@@ -47,5 +47,5 @@ int main(){
      arr.push_back(12);
      arr.push_back(22);
      cout<<arr[0]<<endl;
-     cout<<arr[arr.size()-1]<<endl;
+     cout<<arr[arr.size()-1] <<endl;
 }
